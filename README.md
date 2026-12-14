@@ -29,3 +29,8 @@ devtools::install_github("whitenoise8/MREPP")
 ```
 
 The package depends on [`support`](https://github.com/cran/support) 
+
+
+## Issues and contact
+
+Please open an issue on GitHub, or write to *nicolas.bianco@kit.edu*.
