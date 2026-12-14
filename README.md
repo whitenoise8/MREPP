@@ -24,7 +24,7 @@ grow with *n* to stay accurate. This package implements:
 ## Installation
 
 ```r
-# install.packages("devtools")
+install.packages("devtools")
 devtools::install_github("whitenoise8/MREPP")
 ```
 
