@@ -1,0 +1,42 @@
+Package: MREPP
+Type: Package
+Title: Multi-Resolution Ensembles of Predictive Processes for Spatial Prediction
+Version: 0.1.0
+Authors@R: c(
+    person("Nicolas", "Bianco", role = c("aut", "cre"),
+           email = "maintainer@example.org"),
+    person("Nadja", "Klein", role = "aut"))
+Description: Scalable and robust spatial prediction with Gaussian processes.
+    Implements the Ensemble of Predictive Processes (EPP) and the
+    Multi-Resolution Ensemble of Predictive Processes (MREPP) of Bianco and
+    Klein, "Scalable and Robust Spatial Prediction via Multi-Resolution
+    Ensembles of Predictive Processes". The spatial domain is split with a
+    support-points-based Voronoi tessellation with overlap (SPVT), a
+    predictive process with support-point knots is fitted in every region,
+    local predictions are patched with localisation-kernel weights, and
+    resolutions from coarse to fine are combined with weights learned on a
+    calibration set. The full Gaussian process and the global predictive
+    process with support points are included as baselines.
+License: GPL (>= 3)
+Encoding: UTF-8
+LazyData: true
+Depends:
+    R (>= 4.0.0)
+Imports:
+    deldir,
+    FNN,
+    parallel,
+    stats,
+    support,
+    graphics,
+    grDevices
+Suggests:
+    GpGp,
+    testthat (>= 3.0.0)
+Remotes:
+    cran/support
+URL: https://github.com/USERNAME/MREPP
+BugReports: https://github.com/USERNAME/MREPP/issues
+Config/testthat/edition: 3
+Roxygen: list(markdown = TRUE)
+RoxygenNote: 7.3.1
