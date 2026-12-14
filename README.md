@@ -25,7 +25,7 @@ grow with *n* to stay accurate. This package implements:
 
 ```r
 # install.packages("devtools")
-devtools::install_github("USERNAME/MREPP")
+devtools::install_github("whitenoise8/MREPP")
 ```
 
 The package depends on [`support`](https://github.com/cran/support) 
