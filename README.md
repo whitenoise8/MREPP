@@ -3,7 +3,7 @@
 R implementation of
 
 > Bianco, N. and Klein, N. *Scalable and Robust Spatial Prediction via
-> Multi-Resolution Ensembles of Predictive Processes.* In ArXiv.
+> Multi-Resolution Ensembles of Predictive Processes.* [arXiv:2601.22999](https://arxiv.org/abs/2601.22999).
 
 Gaussian-process (GP) prediction costs O(n³). Predictive processes (PPs)
 reduce this by projecting the GP onto *m* ≪ *n* knots, but they need *m* to
